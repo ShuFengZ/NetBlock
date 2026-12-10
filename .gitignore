@@ -1,0 +1,23 @@
+# 构建产物
+bin/
+obj/
+*.pdb
+
+# 分发打包产物（保留 dist 内的说明文档源文件）
+dist/**/*.exe
+dist/**/*.config
+dist/**/*.zip
+
+# Visual Studio / 用户设置
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# 工具附件
+.codepilot-uploads/
+
+# 系统杂项
+Thumbs.db
+Desktop.ini
